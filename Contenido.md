@@ -1,1 +1,1 @@
-1. [Componente](dasdasd)
+1. [Componente](https://github.com/haroldtaborda/urbanattMobile/wiki/Componente)
